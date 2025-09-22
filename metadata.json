@@ -1,0 +1,7 @@
+{
+  "name": "Pedjagram: AI Photo Booth",
+  "description": "Transform your photos into different styles and eras using the power of AI. See yourself through the decades, create a professional headshot, try on new hairstyles, and more.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
